@@ -43,8 +43,15 @@ export default function Login() {
                     <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} required placeholder="Admin@123" />
                 </label>
                 {error && <p className="error">{error}</p>}
-                <button className="primary" disabled={loading}>
-                    {loading ? 'Signing in...' : 'Login'}
+                <button className={`primary loginBtn ${loading ? 'loading' : ''}`} disabled={loading}>
+                    {loading ? (
+                        <>
+                            <span className="spinner" />
+                            Signing in...
+                        </>
+                    ) : (
+                        'Login'
+                    )}
                 </button>
                 <p className="muted small">Dummy login: {DUMMY_USER.email} / {DUMMY_USER.password}</p>
             </form>

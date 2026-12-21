@@ -65,3 +65,56 @@ input {
 .small {
     font-size: 13px
 }
+.loginBtn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(90deg,#155eaa,#0ea5e9,#155eaa);
+    background-size: 200% 100%;
+    background-position: 0% 0;
+    transition: background-position .5s ease,transform .15s ease,box-shadow .3s ease;
+    overflow: hidden;
+}
+
+    .loginBtn:hover:not(:disabled) {
+        background-position: 100% 0;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(21,94,170,.35);
+    }
+
+    .loginBtn:active:not(:disabled) {
+        transform: translateY(0) scale(.98);
+    }
+
+    .loginBtn::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -60%;
+        width: 40%;
+        height: 100%;
+        background: linear-gradient(120deg,transparent,rgba(255,255,255,.45),transparent);
+        transform: skewX(-20deg);
+        transition: left .6s ease;
+    }
+
+    .loginBtn:hover:not(:disabled)::after {
+        left: 120%;
+    }
+
+.spinner {
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255,255,255,.4);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: spin .7s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg)
+    }
+}
