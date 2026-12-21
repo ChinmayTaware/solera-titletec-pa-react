@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+/.vs/solera-titletec-pa
+/.vs/ProjectSettings.json
+/.vs/slnx.sqlite
+/.vs/VSWorkspaceState.json
+/.vs/slnx.sqlite-journal
