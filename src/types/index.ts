@@ -1,0 +1,9 @@
+export interface Deal{id:string;customer:string;vehicle:string;vin:string;status:'Pending'|'Approved'|'Rejected'|'Completed';type:string;amount:number;createdAt:string}
+export interface InventoryItem{id:string;stockNo:string;vehicle:string;vin:string;status:string;location:string}
+export interface UserAccount{id:string;name:string;email:string;role:string;status:string}
+export interface BillingRecord{id:string;dealId:string;method:string;amount:number;status:string;date:string}
+export interface ReportItem{id:string;name:string;type:string;generatedAt:string;format:string}
+export interface DocumentItem{id:string;name:string;dealId:string;status:string;uploadedAt:string}
+export interface AccountItem{id:string;name:string;type:string;status:string;balance:number}
+export interface AdminItem{id:string;name:string;detail:string;status:string}
+export interface ConfigItem{id:string;key:string;value:string;description:string}
